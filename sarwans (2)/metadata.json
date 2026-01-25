@@ -1,0 +1,8 @@
+{
+  "name": "Sarwans",
+  "description": "The ultimate platform for AI Song Creation, Jobs, Local Services, and 24/7 Grocery delivery in Narnaul, founded by Rajat Sarwan.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
